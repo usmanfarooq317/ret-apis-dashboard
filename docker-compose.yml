@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  retapis_service:
+    image: ret-api-dashboard
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ret-api-dashboard
+    ports:
+      - "5020:5020"
+    volumes:
+      - .:/app
+    restart: always
